@@ -1,0 +1,11 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\boards",
+    "\\boards\\shields",
+    "\\boards\\shields\\charybdis_bt",
+    "\\config"
+  ],
+  "SelectedNode": "\\boards\\shields\\charybdis_bt\\Kconfig.defconfig",
+  "PreviewInSolutionExplorer": false
+}
